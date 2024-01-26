@@ -1,7 +1,7 @@
 # Power Ampache 2
 ### Android music client for [Ampache](https://ampache.org/) 
 Using the latest Material3 design guidelines <br>
-App is currenly under heavy development, a more complete README coming soon
+_**App is currenly under heavy development, a more complete README coming soon**_
 
 ![image](https://github.com/icefields/Power-Ampache-2/assets/149625124/02e34f44-5145-4041-b57f-683843b4feec)
 
