@@ -1,4 +1,4 @@
-### Screenshots (MaterialYou Theme, matches the colour scheme of the phone)
+**(MaterialYou Theme, matches the colour scheme of the phone)**
 | |  | |
 | ----------- | ----------- | ----------- |
 | **Home Screen** |  | **Music Player pull-up view** |
